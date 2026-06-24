@@ -13,16 +13,16 @@
 
 ## Tech Stack
 
-**Languages**
+**Languages :**
 C++, Python, JavaScript, SQL
 
-**Web Development**
+**Web Development :**
 HTML, CSS, JavaScript, React
 
-**Machine Learning & Data Science**
+**Machine Learning & Data Science :**
 NumPy, Pandas, Scikit-Learn, Matplotlib
 
-**Tools**
+**Tools :**
 Git, GitHub, Jupyter Notebook, VS Code
 
 ---
